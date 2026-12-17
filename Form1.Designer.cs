@@ -35,6 +35,8 @@
             label2 = new Label();
             listBox1 = new ListBox();
             button2 = new Button();
+            label3 = new Label();
+            label4 = new Label();
             SuspendLayout();
             // 
             // textBox1
@@ -67,8 +69,9 @@
             label1.AutoSize = true;
             label1.Location = new Point(112, 291);
             label1.Name = "label1";
-            label1.Size = new Size(0, 15);
+            label1.Size = new Size(34, 15);
             label1.TabIndex = 3;
+            label1.Text = "應找:";
             // 
             // label2
             // 
@@ -96,11 +99,33 @@
             button2.UseVisualStyleBackColor = true;
             button2.Click += button2_Click;
             // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Microsoft JhengHei UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 136);
+            label3.Location = new Point(26, 76);
+            label3.Name = "label3";
+            label3.Size = new Size(48, 24);
+            label3.TabIndex = 6;
+            label3.Text = "商品";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Microsoft JhengHei UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 136);
+            label4.Location = new Point(12, 157);
+            label4.Name = "label4";
+            label4.Size = new Size(67, 24);
+            label4.TabIndex = 7;
+            label4.Text = "客人付";
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(577, 361);
+            Controls.Add(label4);
+            Controls.Add(label3);
             Controls.Add(listBox1);
             Controls.Add(label2);
             Controls.Add(label1);
@@ -123,5 +148,7 @@
         private Label label2;
         private ListBox listBox1;
         private Button button2;
+        private Label label3;
+        private Label label4;
     }
 }
